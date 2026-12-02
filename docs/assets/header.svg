@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Professional English</title>
+  <desc id="d">Header: Professional English, 2nd year of DAM · English for software developers. Pills: Reading, Writing, Listening, Speaking, CV, Interviews.</desc>
+  <style>
+    .f { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  </style>
+  <rect width="1280" height="400" rx="28" fill="#fbfbfd"/>
+  <circle cx="1170" cy="70" r="16" fill="#4285F4"/>
+  <circle cx="1212" cy="70" r="16" fill="#EA4335"/>
+  <circle cx="1170" cy="112" r="16" fill="#FBBC04"/>
+  <circle cx="1212" cy="112" r="16" fill="#34A853"/>
+  <text x="64" y="150" class="f" font-size="92" font-weight="800" fill="#1f2328" letter-spacing="-2">Professional English</text>
+  <text x="68" y="205" class="f" font-size="30" font-weight="500" fill="#59636e">2nd year of DAM · English for software developers</text>
+  <g class="f" text-anchor="middle">
+    <rect x="64" y="270" width="169" height="64" rx="32" fill="#4285F4"/>
+    <text x="148" y="313" font-size="27" font-weight="600" fill="#ffffff">Reading</text>
+    <rect x="258" y="270" width="169" height="64" rx="32" fill="#EA4335"/>
+    <text x="342" y="313" font-size="27" font-weight="600" fill="#ffffff">Writing</text>
+    <rect x="451" y="270" width="198" height="64" rx="32" fill="#FBBC04"/>
+    <text x="551" y="313" font-size="27" font-weight="600" fill="#1f2328">Listening</text>
+    <rect x="675" y="270" width="183" height="64" rx="32" fill="#34A853"/>
+    <text x="767" y="313" font-size="27" font-weight="600" fill="#ffffff">Speaking</text>
+    <rect x="883" y="270" width="94" height="64" rx="32" fill="#A142F4"/>
+    <text x="931" y="313" font-size="27" font-weight="600" fill="#ffffff">CV</text>
+    <rect x="1003" y="270" width="213" height="64" rx="32" fill="#F06292"/>
+    <text x="1109" y="313" font-size="27" font-weight="600" fill="#ffffff">Interviews</text>
+  </g>
+</svg>
