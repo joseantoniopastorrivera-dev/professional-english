@@ -6,7 +6,7 @@ PDF: `CoverLetter_Indra_JuniorJava_JoseAntonio_PastorRivera.pdf` (Europass cover
 ---
 
 **José Antonio Pastor Rivera**
-Alcalá de Henares (Madrid), Spain · joseantoniopastorrivera@gmail.com · (+34) 622 684 708
+Alcalá de Henares (Madrid), Spain · <joseantoniopastorrivera@gmail.com> · (+34) 622 684 708
 
 Indra Group – Recruitment Team
 Avenida de Bruselas, 35, 28108 Alcobendas (Madrid), Spain
