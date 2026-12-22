@@ -8,6 +8,16 @@ Notes, technical vocabulary and activities for the Professional English module, 
 
 ---
 
+## Getting started
+
+```bash
+git clone https://github.com/joseantoniopastorrivera-dev/professional-english.git
+```
+
+The documents open in any PDF or ODT viewer. Every pull request and push to `main` runs markdownlint on the Markdown files (`.github/workflows/markdown-lint.yml`).
+
+---
+
 ## Sessions
 
 | Folder | Contents |
@@ -15,6 +25,8 @@ Notes, technical vocabulary and activities for the Professional English module, 
 | `recursos/` | Reference material for the whole course (*English Grammar in Use*) |
 | `session-1-present-simple-vs-present-continuous/` | A press reading, present simple and continuous grammar, and a B2 practice reading; includes the technical article, the model summary and my writing (`writing-summary-charlie-kirk.md`, submitted as `.odt` and `.pdf`) |
 | `session-2-cv-cover-letter-and-job-interviews/` | CV, cover letter, Europass and LinkedIn, and grammar for IT interviews; includes my Europass CV and my cover letter for a Junior Java role at Indra, in PDF and in Markdown |
+| `session-3-past-simple-vs-past-continuous/` | Past simple and past continuous, practised through two B2 readings: one on work-life balance and one done in class (test 5) |
+| `session-4-it-job-interviews-and-elevator-pitch/` | IT job interviews and the elevator pitch: two slide decks and a student worksheet |
 
 ---
 
