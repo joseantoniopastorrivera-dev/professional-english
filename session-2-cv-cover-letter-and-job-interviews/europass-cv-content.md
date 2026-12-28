@@ -6,7 +6,6 @@ José Antonio Pastor Rivera · 2º DAM · Professional English – Session 2
 
 - **Name:** José Antonio Pastor Rivera
 - **Email:** <joseantoniopastorrivera@gmail.com>
-- **Phone:** (+34) 622 684 708
 - **Address:** Alcalá de Henares (Madrid), Spain
 - **LinkedIn:** <https://www.linkedin.com/in/jose-antonio-pastor-rivera>
 - **GitHub:** <https://github.com/joseantoniopastorrivera-dev>
